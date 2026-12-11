@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101513">
+  <meta name="description" content="Meet NOBI, a robot in training for humanity. Follow the experiment and decide what he faces next.">
+  <title>NOBI / Mission Control — Spodymun</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar" id="top">
+    <div class="shell nav-wrap">
+      <a class="brand" href="#top" aria-label="NOBI home"><span class="brand-icon"><i></i><i></i></span><span>NOBI<span class="brand-period">.</span><small>BY SPODYMUN</small></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav id="nav" aria-label="Main navigation"><a href="#experiment">The experiment</a><a href="#missions">Missions</a></nav>
+      <a class="nav-social" href="https://www.instagram.com/spodymun/" target="_blank" rel="noopener noreferrer">@spodymun <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" id="experiment" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> PROJECT NOBI <span class="muted">/</span> MISSION CONTROL</p>
+        <h1 id="hero-title">Can a robot<br>survive <em>humanity?</em></h1>
+        <p class="lead">Meet NOBI. A robot learning to navigate the most unpredictable environment ever created: us.</p>
+        <p class="sublead">For now, he lives in a simulation. One day, he'll enter the real world. You decide what he faces along the way.</p>
+        <div class="hero-actions"><a class="button primary" href="https://www.instagram.com/spodymun/" target="_blank" rel="noopener noreferrer">Suggest a challenge <span aria-hidden="true">↗</span></a><a class="button secondary" href="#missions">Explore missions <span aria-hidden="true">↓</span></a></div>
+        <p class="tagline">YOU COMMENT. I SIMULATE. HE SUFFERS.</p>
+      </div>
+      <div class="robot-panel" aria-label="NOBI concept illustration and project status">
+        <div class="panel-top"><span><span class="tiny-square"></span> SUBJECT / NOBI</span><span class="badge"><span class="live-dot"></span> <span id="environment">SIMULATION</span></span></div>
+        <div class="robot-stage"><span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+          <span class="stage-label">CONCEPT VIEW<br><span>NOT A LIVE FEED</span></span><img src="assets/images/nobi.svg" alt="Concept illustration of NOBI, a small wheeled robot with two luminous eyes"><span class="stage-coordinate">SUBJECT_001 / 00</span>
+        </div>
+        <div class="robot-caption"><div><strong>NOBI</strong><small>Not Optimized, But Improving.</small></div><span class="version" id="robot-version">v0.1 · CONCEPT</span></div>
+        <div class="robot-facts"><div><small>PHYSICAL BODY</small><strong id="physical">Pending</strong></div><div><small>HUMAN EXPERIENCE</small><strong id="experience">None whatsoever.</strong></div></div>
+      </div>
+    </section>
+    <section class="stats" aria-label="Mission statistics"><div><span class="stat-icon">◎</span><div><strong id="stat-missions">00</strong><small>MISSIONS CLEARED</small></div></div><div><span class="stat-icon">◇</span><div><strong id="stat-skills">00</strong><small>SKILLS UNLOCKED</small></div></div><div><span class="stat-icon">↗</span><div><strong id="stat-attempts">00</strong><small>TEST ATTEMPTS</small></div></div><div><span class="stat-icon">⌁</span><div><strong class="stat-word" id="stat-status">INITIALIZING</strong><small>PROJECT STATUS</small></div></div></section>
+    <section id="missions" class="section" aria-labelledby="missions-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / THE FIELD TESTS</p><h2 id="missions-title">Mission log<span>.</span></h2></div><p>Real engineering. Questionable situations.</p></div>
+      <div class="mission-feature" id="current-mission"><div class="mission-info"><span class="eyebrow">FIRST MISSION / 001</span><h3>Learning to exist.</h3><p>Move without hitting a wall. A surprisingly ambitious starting point.</p><span class="status-pill planned">Planned</span></div><div class="mission-art" aria-hidden="true"><div class="radar"><div></div><div></div><div></div><span>◎</span></div><span class="mission-art-label">TEST ENVIRONMENT / 001</span></div></div>
+      <div class="archive-head"><h3>All missions <span id="mission-count" class="counter">01</span></h3><div class="filters" role="group" aria-label="Filter missions"><button class="filter active" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="passed" aria-pressed="false">Passed</button><button class="filter" data-filter="failed" aria-pressed="false">Failed</button><button class="filter" data-filter="planned" aria-pressed="false">Planned</button></div></div>
+      <div id="mission-list" class="mission-list" aria-live="polite"></div>
+      <p class="fineprint" id="data-notice" hidden>Project data could not be loaded. Showing the starter version.</p>
+    </section>
+  </main>
+  <noscript><div class="shell fineprint">JavaScript is required to display the mission archive and progress data.</div></noscript>
+</body>
+</html>

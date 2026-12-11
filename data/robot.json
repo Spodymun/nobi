@@ -1,0 +1,14 @@
+{
+  "name": "NOBI",
+  "version": "v0.1 · CONCEPT",
+  "environment": "SIMULATION",
+  "physical": "Pending",
+  "experience": "None whatsoever.",
+  "status": "INITIALIZING",
+  "skills": [
+    {"id":"mobility", "icon":"↗", "title":"Basic mobility", "description":"Move without making contact with every nearby wall.", "unlocked":false},
+    {"id":"perception", "icon":"◎", "title":"Perception", "description":"Understand what is in the way. Possibly why.", "unlocked":false},
+    {"id":"navigation", "icon":"◇", "title":"Autonomous navigation", "description":"Find a route through an unfamiliar environment.", "unlocked":false},
+    {"id":"humanity", "icon":"⌁", "title":"Human interaction", "description":"Survive the unpredictable behaviour of humans.", "unlocked":false}
+  ]
+}
